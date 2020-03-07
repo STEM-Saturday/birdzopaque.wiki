@@ -1,0 +1,3 @@
+3/7/20
+    
+   I have completed creating my GitHub account along with adding the description for the groups GitHub that was recently created. Lily and I were also working on researching NYC rules and regulations. I would also like to mention that I was the one who successfully found the "glass film" off of amazon. I also completed a sketch of an idea of what our project may look like inside a house.
