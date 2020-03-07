@@ -1,2 +1,2 @@
-Welcome to the birdzopaque wiki!
-jjjnjjjj
+3/7/2020
+today, the group worked on looking into ny regulatuions on opaque windows, ordering opacity changing film, gathering arduinos for light sensors and movement sensors. I looked into the regulations, and all the documents only described regulations on opaque doors, so we will continue looking. I also found and added the opaque window film onto the bill of materials, along with the light sensors not found in the mnakerspace. Lastly, i drew a diagram of the placement of sensors attached to the windows throughout the room.
