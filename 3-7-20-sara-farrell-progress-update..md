@@ -1,0 +1,1 @@
+I made a materials list. Today I got to go to the makerspace and get some parts for our project. I set up my GitHub and got to learn how to use it. I started working on getting a photoresistor to light up an LED.
